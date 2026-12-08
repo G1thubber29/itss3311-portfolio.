@@ -5,6 +5,7 @@ Name: Aiden Cheung
 This work contains my three ITSS projects with Python throughout this semester. Where each project is a demonstration of my skills and growth in basic programming with Python.
 
 Projects:
+
 A2 Profile Card Builder
 I developed a code that takes in the users information, like their name, birth year, city, etc... and return a labeled card of the information provided by the user. This demonstrated by first work with programming where I practiced taking user input and creating a formal output. 
 
