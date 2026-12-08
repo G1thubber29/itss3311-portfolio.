@@ -1,5 +1,7 @@
 ITSS 3311 Career Portfolio
 
+Name: Aiden Cheung
+
 This work contains my three ITSS projects with Python throughout this semester. Where each project is a demonstration of my skills and growth in basic programming with Python.
 
 Projects:
