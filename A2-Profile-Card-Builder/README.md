@@ -2,7 +2,7 @@ A2 Profile Card Builder
 
 What it does: The program will prompt the user to provide information like name, age, hobby, city, and birth year. Then provide a profile card containing the provided information.
 
-How to run it: Open Python, open profile_card.py then run the program. Enter your name, age, hobby, and city.
+How to run it: Open Python, open A2_Profile_Card_Builder_.py then run the program. Enter your name, age, hobby, and city.
 
 <img width="1917" height="1135" alt="image" src="https://github.com/user-attachments/assets/11fcc586-c088-4281-ade2-5b31d51e47ff" />
 
